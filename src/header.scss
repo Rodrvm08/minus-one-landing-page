@@ -1,0 +1,55 @@
+@use 'variaveis';
+
+.header {
+    background-color: variaveis.$corDeFundo;
+    position: sticky;
+    top: 0;
+    left: 0;
+    transition: background-color .5s ease;
+
+    &-is-hidden {
+        background-color: transparent;
+
+        .header {
+            &-logo, &-links-item:first-child {
+                opacity: 0;
+            }
+        }
+    }
+
+    &-container {
+        display: flex;
+        justify-content: space-between;
+        padding: 5px 35px;
+    }
+
+    &-logo {
+        max-width: 80px;
+        width: 100%;
+        transition: opacity .5s ease;
+    }
+
+    &-links {
+        align-items: center;
+        display: flex;
+
+        .button {
+            text-decoration: none;
+            padding: 8px 14px;
+            letter-spacing: 1px;
+            background-color: variaveis.$corBotao;
+            border-radius: 3px;
+        }
+
+        &-item {
+            a {
+                color: variaveis.$corTextoPrincipal;
+            }
+
+            margin: 5px;
+            list-style: none;
+            text-decoration: none;
+            transition: opacity .5s ease;
+        }
+    }
+}

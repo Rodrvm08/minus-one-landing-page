@@ -1,0 +1,13 @@
+@use 'variaveis';
+
+.blurb {
+    background-color: variaveis.$corDeFundo;
+    padding: 5.6vw;
+    text-align: justify;
+
+    p {
+        color: variaveis.$corTextoPrincipal;
+        font-size: 20px;
+        text-transform: capitalize;
+    }
+}

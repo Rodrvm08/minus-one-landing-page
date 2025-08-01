@@ -1,0 +1,93 @@
+@use 'variaveis';
+
+.shows {
+    padding: 2vw 5.6vw;
+    min-height: 30vw;
+    background-color: variaveis.$corDeFundo;
+
+    &__tabs {
+        button {
+            color: variaveis.$corTextoPrincipal;
+        }
+    }
+
+    &__list {
+        li {
+            list-style: none;
+        }
+
+        margin-top: 44px;
+        display: none;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 24px;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        &--is-active{
+            display: grid;
+        }
+
+        &__item {
+            img {
+                width: 500px;
+                height: 300px;
+                max-width: 100%;
+                border-radius: 4px;
+
+                @media (max-width: 768px) {
+                    height: 250px;
+                }
+
+            }
+        }
+        &__cast {
+            img {
+                aspect-ratio: 16/9;
+                height: 500px;
+                max-width: 100%;
+                border-radius: 4px;
+
+                @media (max-width: 768px) {
+                    height: 300px;
+                }
+
+                @media (max-width: 480px) {
+                    height: 250px;
+                }
+            }
+        }
+    }
+
+    &__tabs {
+        display: flex;
+        justify-content: center;
+
+        @media (max-width: 768px) {
+            white-space: nowrap;
+            overflow-x: scroll;
+            padding-left: 28px;
+        }
+
+        &__button {
+            color: variaveis.$corTextoSecundario;
+            font-size: 20px;
+            border: none;
+            padding-bottom: 5px;
+            background: none;
+            text-transform: uppercase;
+            margin: 0 1vw;
+            cursor: pointer;
+            border-bottom: 5px solid transparent;
+
+            &--is-active {
+                border-color: variaveis.$corTextoSecundario;
+            }
+
+            @media (max-width: 768px) {
+                font-size: 16px;
+            }
+        }
+    }
+}

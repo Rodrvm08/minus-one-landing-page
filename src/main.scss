@@ -1,0 +1,18 @@
+@use 'variaveis';
+@use 'devices';
+@use 'show';
+@use 'hero';
+@use 'footer';
+@use 'header';
+@use 'blurb';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    list-style: none;
+}
+
+
+
